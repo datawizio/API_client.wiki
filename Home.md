@@ -6,21 +6,21 @@
 3. После подгрузки данных в промежуточною базу, специалистам клиента необходимо заполнить таблицы **CustomerDocSum** и **SupplierDocSum**, где будут суммироваться данные за день. Это необходимо для проверки данных после загрузки на сервис.
 
 **CustomerDocSum** - таблица для проверки данных
-storage_id*  (int | varchar) - ID склада
-date* (date) - дата 
-document_type_id* (int | varchar) тип документов с клиентами
-documents_qty* (decimal) - количество документов
-total_price* (decimal) - общая сумма
-qty* (decimal) - количество товара
-profit* (decimal) - прибыль
+* storage_id*  (int | varchar) - ID склада
+* date* (date) - дата 
+* document_type_id* (int | varchar) тип документов с клиентами
+* documents_qty* (decimal) - количество документов
+* total_price* (decimal) - общая сумма
+* qty* (decimal) - количество товара
+* profit* (decimal) - прибыль
  
 **SupplierDocSum** - таблица для проверки данных
-storage_id*  (int | varchar) - ID склада
-date* (date) - дата 
-document_type_id* (int | varchar) - тип документов с поставщиками
-documents_qty* (decimal) - количество документов
-total_price* (decimal) - общая сумма 
-qty* (decimal) - количество товара
+* storage_id*  (int | varchar) - ID склада
+* date* (date) - дата 
+* document_type_id* (int | varchar) - тип документов с поставщиками
+* documents_qty* (decimal) - количество документов
+* total_price* (decimal) - общая сумма 
+* qty* (decimal) - количество товара
 
 4. После загрузки данных в промежуточную базу, начинается процесс загрузки данных в базу сервиса.
 5. Во время этой загрузки происходит процесс валидации данных. 
